@@ -1,0 +1,3 @@
+2026-07-24 19:11:50,062 - INFO - Testing logging...
+2026-07-24 19:11:50,062 - WARNING - This is a warning.
+2026-07-24 19:11:50,063 - ERROR - This is an error.
